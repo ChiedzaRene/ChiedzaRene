@@ -4,8 +4,6 @@
 GDG Campus Lead · Millennium Fellow ·
 BSc Hons Computer Science @ Midlands State University, Zimbabwe · Expected Dec 2027
 
-Raw data comes in, decisions come out — somewhere in the middle I'm training models and building dashboards. Focused on problems that actually matter in my community.
-
 ---
 
 ## Tech stack
